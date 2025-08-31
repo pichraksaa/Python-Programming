@@ -1,0 +1,6 @@
+print("My Personality information")
+print("-----------------------------")
+print("Full Name            : Chan Dara")
+print("Gender               : Male")
+print("Address              : Phnom Penh")
+print("Future Goals         : Software Development")
